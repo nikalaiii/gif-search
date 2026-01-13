@@ -1,7 +1,8 @@
 import axios from "axios";
 import { mapGifFromApi } from "./mapGifFromApi.ts";
 
-const API_KEY = "WrpbGncCYDbGkJ9OaXVeKt9ljeQm4kWj";
+const API_KEY = process.env.GIF_API_KEY || "WrpbGncCYDbGkJ9OaXVeKt9ljeQm4kWj";
+
 const BASE_URL = `https://api.giphy.com/v1/gifs/search`;
 
 const fetchGifs = async (
